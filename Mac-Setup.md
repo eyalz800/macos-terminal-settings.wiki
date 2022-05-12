@@ -39,6 +39,7 @@ Install the `MesloLGM Nerd Font Mono.ttf`
 * System Preferences -> Trackpad: Uncheck "Swipe between pages" and "App Expose"
 * System Preferences -> Battery -> Battery: Turn display off after 15 mins.
 * System Preferences -> Dock: Double click a window's title bar to: zoom.
+* System Preferences -> Spotlight -> turn off bookmark, conversion, developer, fonts, other, siri.
 * Spotlight -> Screenshot: Change options to clipboard
 
 ## Dock
