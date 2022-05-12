@@ -38,6 +38,7 @@ Install the `MesloLGM Nerd Font Mono.ttf`
 * System Preferences -> Keyboard -> Input Sources: English is ABC, Hebrew is "Hebrew - PC". Check all checkboxes for both.
 * System Preferences -> Trackpad: Uncheck "Swipe between pages" and "App Expose"
 * System Preferences -> Battery -> Battery: Turn display off after 15 mins.
+* System Preferences -> Dock: Double click a window's title bar to: zoom.
 
 ## Dock
 ```sh
