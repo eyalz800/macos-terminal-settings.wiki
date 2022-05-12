@@ -37,7 +37,7 @@ Install the `MesloLGM Nerd Font Mono.ttf`
 * System Preferences -> Keyboard -> Shortcuts: Change next input source to Ctrl+Space
 * System Preferences -> Keyboard -> Input Sources: English is ABC, Hebrew is "Hebrew - PC". Check all checkboxes for both.
 * System Preferences -> Trackpad: Uncheck "Swipe between pages" and "App Expose"
-* System Preferences -> Battery -> Battery: Turn display off after 15 mins.
+* System Preferences -> Battery -> Battery: Turn display off after 15 mins, power adapter - never.
 * System Preferences -> Dock: Double click a window's title bar to: zoom.
 * System Preferences -> Spotlight -> turn off bookmark, conversion, developer, fonts, other, siri. (to really disable developer you need `touch /Applications/Xcode.app && chflags hidden /Applications/Xcode.app`
 * Spotlight -> Screenshot: Change options to clipboard
