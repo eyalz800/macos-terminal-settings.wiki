@@ -32,7 +32,7 @@ Install the `MesloLGM Nerd Font Mono.ttf`
 * System Preferences -> Keyboard: Key repeat to max, Delay Until Repeat to 3 (zero based)
 * System Preferences -> Keyboard -> Modifier Keys: Globe to Control, Control to fn
 * System Preferences -> Keyboard -> Shortcuts: Disable display shortcut F14, F15, and
-* System Preferences -> Keyboard -> Shortcuts: Disable mission control Application Windows, and Show Desktop
+* System Preferences -> Keyboard -> Shortcuts: Disable mission control Application Windows, Show Desktop, and C+Number
 * System Preferences -> Keyboard -> Shortcuts: Change mission control to ctrl+command+up
 * System Preferences -> Keyboard -> Shortcuts: Change mission control move to left and move to right to ctrl+command+left/right
 * System Preferences -> Keyboard -> Shortcuts: Change next input source to Ctrl+Space
