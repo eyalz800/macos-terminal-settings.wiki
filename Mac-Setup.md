@@ -9,8 +9,8 @@ sudo softwareupdate --install-rosetta
 ```sh
 cp karabiner.json ~/.config/karabiner/
 ```
-Add `/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_grabber/observer` to privacy settings.
-For non-us layouts - map `non_us_backslash` to `grave_accent_and_tilde`.
+3. Add `/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_grabber/observer` to privacy settings.
+4. For non-us layouts - map `non_us_backslash` to `grave_accent_and_tilde`.
 
 ## Install Brew:
 ```sh
