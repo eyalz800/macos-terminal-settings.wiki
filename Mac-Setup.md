@@ -40,6 +40,7 @@ Install the `MesloLGM Nerd Font Mono.ttf`
 * System Preferences -> Battery -> Battery: Turn display off after 15 mins, power adapter - never.
 * System Preferences -> Dock: Double click a window's title bar to: zoom.
 * System Preferences -> Spotlight -> turn off bookmark, conversion, developer, fonts, other, siri. (to really disable developer you need `touch /Applications/Xcode.app && chflags hidden /Applications/Xcode.app`
+* System Preferences -> Mission Control: Stop Rearranging Spaces
 * Spotlight -> Screenshot: Change options to clipboard
 
 ## Dock
