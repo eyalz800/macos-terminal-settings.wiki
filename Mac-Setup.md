@@ -37,6 +37,7 @@ Install the `MesloLGM Nerd Font Mono.ttf`
 * System Preferences -> Keyboard -> Shortcuts: Change mission control move to left and move to right to ctrl+command+left/right
 * System Preferences -> Keyboard -> Shortcuts: Change next input source to Ctrl+Space
 * System Preferences -> Keyboard -> Shortcuts: Remove Ctrl+F* shortcuts from keyboard section.
+* System Preferences -> Keyboard -> Shortcuts: Use keyboard navigation to move focus.
 * System Preferences -> Keyboard -> Input Sources: English is ABC, Hebrew is "Hebrew - PC". Check all checkboxes for both.
 * System Preferences -> Trackpad: Uncheck "Swipe between pages" and "App Expose"
 * System Preferences -> Battery -> Battery: Turn display off after 15 mins, power adapter - never.
